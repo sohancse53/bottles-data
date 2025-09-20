@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "size": "500ml",
+    "weight": "15g",
+    "price": 20,
+    "material": "Plastic",
+    "usageDuration": "Single-use (disposable)",
+    "lifeSpan": "1 day",
+    "suitableFor": "Cold drinks only",
+    "image": "https://images.unsplash.com/photo-1603398938378-df7c3a7e2e08?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "size": "1L",
+    "weight": "25g",
+    "price": 35,
+    "material": "Plastic",
+    "usageDuration": "Single-use (disposable)",
+    "lifeSpan": "1 day",
+    "suitableFor": "Cold drinks only",
+    "image": "https://images.unsplash.com/photo-1625609826982-60f8b4e9d9f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 3,
+    "brand": "Fiji",
+    "size": "1.5L",
+    "weight": "40g",
+    "price": 120,
+    "material": "Plastic (Premium)",
+    "usageDuration": "Single-use (but can be reused a few times)",
+    "lifeSpan": "Up to 1 week",
+    "suitableFor": "Cold drinks only",
+    "image": "https://images.unsplash.com/photo-1627392821642-2f47779fba38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 4,
+    "brand": "Hydro Flask",
+    "size": "750ml",
+    "weight": "350g",
+    "price": 2500,
+    "material": "Stainless Steel",
+    "usageDuration": "Reusable",
+    "lifeSpan": "5–10 years",
+    "suitableFor": "Hot and cold drinks",
+    "image": "https://images.unsplash.com/photo-1625609855240-68d8a3d79042?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 5,
+    "brand": "Milton",
+    "size": "1L",
+    "weight": "500g",
+    "price": 800,
+    "material": "Metal",
+    "usageDuration": "Reusable",
+    "lifeSpan": "3–7 years",
+    "suitableFor": "Hot and cold drinks",
+    "image": "https://images.unsplash.com/photo-1625609832040-0f1e5096d85d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+  }
+]
